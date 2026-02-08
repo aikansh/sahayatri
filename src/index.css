@@ -1,3 +1,300 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+﻿/* ================================
+   Sahayatri – Plain CSS Utilities
+   Replaces Tailwind completely
+   ================================ */
+
+:root {
+  --bg: #f6f3ee;
+  --surface: #fffcf7;
+  --border: #e7e2da;
+  --teal: #0d9488;
+  --teal-dark: #0f766e;
+
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+  --text-muted: #9ca3af;
+}
+
+/* ---------- Reset ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+/* ---------- Layout ---------- */
+.min-h-screen {
+  min-height: 100vh;
+}
+
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.max-w-md {
+  max-width: 420px;
+}
+
+.fixed {
+  position: fixed;
+}
+
+.sticky {
+  position: sticky;
+}
+
+.top-0 {
+  top: 0;
+}
+
+.bottom-0 {
+  bottom: 0;
+}
+
+.left-0 {
+  left: 0;
+}
+
+.right-0 {
+  right: 0;
+}
+
+.z-40 {
+  z-index: 40;
+}
+
+.z-50 {
+  z-index: 50;
+}
+
+/* ---------- Spacing ---------- */
+.px-2 { padding-left: 8px; padding-right: 8px; }
+.px-3 { padding-left: 12px; padding-right: 12px; }
+.px-4 { padding-left: 16px; padding-right: 16px; }
+
+.py-1 { padding-top: 4px; padding-bottom: 4px; }
+.py-1\.5 { padding-top: 6px; padding-bottom: 6px; }
+.py-2 { padding-top: 8px; padding-bottom: 8px; }
+.py-3 { padding-top: 12px; padding-bottom: 12px; }
+.py-4 { padding-top: 16px; padding-bottom: 16px; }
+
+.pb-4 { padding-bottom: 16px; }
+.pb-24 { padding-bottom: 96px; }
+
+.pt-3 { padding-top: 12px; }
+.pt-4 { padding-top: 16px; }
+
+.mt-1 { margin-top: 4px; }
+.mt-2 { margin-top: 8px; }
+.mt-3 { margin-top: 12px; }
+
+.mb-1 { margin-bottom: 4px; }
+.mb-3 { margin-bottom: 12px; }
+
+.gap-1 { gap: 4px; }
+.gap-2 { gap: 8px; }
+.gap-3 { gap: 12px; }
+
+/* ---------- Flex & Grid ---------- */
+.flex {
+  display: flex;
+}
+
+.inline-flex {
+  display: inline-flex;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.items-start {
+  align-items: flex-start;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.grid {
+  display: grid;
+}
+
+.grid-cols-1 {
+  grid-template-columns: 1fr;
+}
+
+.grid-cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-cols-6 {
+  grid-template-columns: repeat(6, 1fr);
+}
+
+/* ---------- Borders & Cards ---------- */
+.border {
+  border: 1px solid var(--border);
+}
+
+.border-t {
+  border-top: 1px solid var(--border);
+}
+
+.border-b {
+  border-bottom: 1px solid var(--border);
+}
+
+.rounded-xl {
+  border-radius: 12px;
+}
+
+.rounded-2xl {
+  border-radius: 16px;
+}
+
+.rounded-full {
+  border-radius: 9999px;
+}
+
+/* ---------- Backgrounds ---------- */
+.bg-white {
+  background: white;
+}
+
+.bg-black\/25 {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.bg-neutral-50 {
+  background: #fafafa;
+}
+
+.bg-teal-600 {
+  background: var(--teal);
+}
+
+/* ---------- Text ---------- */
+.text-xs { font-size: 12px; }
+.text-sm { font-size: 14px; }
+.text-[11px] { font-size: 11px; }
+
+.font-medium { font-weight: 500; }
+.font-semibold { font-weight: 600; }
+
+.text-neutral-900 { color: var(--text-primary); }
+.text-neutral-800 { color: #1f2937; }
+.text-neutral-700 { color: #374151; }
+.text-neutral-600 { color: #4b5563; }
+.text-neutral-500 { color: var(--text-secondary); }
+.text-neutral-400 { color: var(--text-muted); }
+
+.text-white {
+  color: white;
+}
+
+.text-teal-700 {
+  color: var(--teal-dark);
+}
+
+/* ---------- Effects ---------- */
+.shadow-sm {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.backdrop-blur {
+  backdrop-filter: blur(6px);
+}
+
+.transition {
+  transition: all 0.15s ease;
+}
+
+.hover\:bg-neutral-50:hover {
+  background: #fafafa;
+}
+
+/* ---------- Inputs ---------- */
+input,
+textarea,
+select {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  padding: 8px 12px;
+  background: rgba(255, 255, 255, 0.6);
+  color: var(--text-primary);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--teal);
+}
+
+/* ---------- Utility ---------- */
+.whitespace-pre-wrap {
+  white-space: pre-wrap;
+}
+
+.line-through {
+  text-decoration: line-through;
+}
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+.overflow-x-auto {
+  overflow-x: auto;
+}
+
+.shrink-0 {
+  flex-shrink: 0;
+}
+
+.leading-none {
+  line-height: 1;
+}
+
+.leading-relaxed {
+  line-height: 1.6;
+}

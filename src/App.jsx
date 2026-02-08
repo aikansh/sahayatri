@@ -712,6 +712,7 @@ function Card({ children, className }) {
 
 function CardHeader({ title, subtitle, right }) {
   return (
+    
     <div className="px-4 pt-4 flex items-start justify-between gap-3">
       <div className="min-w-0">
         <div className="text-sm font-semibold text-neutral-900 truncate">{title}</div>
